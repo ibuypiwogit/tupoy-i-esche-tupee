@@ -1,0 +1,40 @@
+{
+  "name": "tupoy-i-esche-tupee",
+  "version": "1.0.0",
+  "description": "ТУПОЙ И ЕЩЁ ТУПЕЕ — онлайн-викторина",
+  "main": "client/main.js",
+  "author": "Independent game project",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win nsis",
+    "server": "node server/index.js"
+  },
+  "devDependencies": {
+    "electron": "^34.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.indie.tupoyieschetupee",
+    "productName": "ТУПОЙ И ЕЩЁ ТУПЕЕ",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "client/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "artifactName": "Tupoy-i-Esche-Tupee-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}

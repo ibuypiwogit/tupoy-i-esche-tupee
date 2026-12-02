@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ТУПОЙ И ЕЩЁ ТУПЕЕ</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-glow glow-a"></div><div class="bg-glow glow-b"></div>
+<header><div class="brand"><span class="brand-mark">Т?</span><div><b>ТУПОЙ <i>И ЕЩЁ</i> ТУПЕЕ</b><small>ОНЛАЙН-БИТВА МОЗГОВ</small></div></div><div class="top-right"><span class="live-dot"></span> ONLINE <span class="version">v1.0</span></div></header>
+<main>
+<section id="home" class="screen active">
+  <div class="hero"><div class="eyebrow">◆ САМЫЙ НЕСЕРЬЁЗНЫЙ ИНТЕЛЛЕКТУАЛЬНЫЙ БАТТЛ</div>
+  <h1>ДУМАЙ БЫСТРО.<br><span>ОТВЕЧАЙ СМЕЛО.</span></h1>
+  <p>Собери друзей. Проверь, кто тут гений, а кто просто нажимает кнопки.</p></div>
+  <div class="panel lobby-panel">
+    <div class="tabs"><button class="tab active">СЕТЕВАЯ ИГРА</button><span class="pill">MULTIPLAYER</span></div>
+    <label>ТВОЁ ИГРОВОЕ ИМЯ</label><input id="nickname" maxlength="18" placeholder="Например, Капитан Очевидность" value="Игрок">
+    <div class="two-actions"><button id="createBtn" class="primary">СОЗДАТЬ КОМНАТУ <b>↗</b></button><div class="join-box"><input id="roomCode" maxlength="6" placeholder="КОД"><button id="joinBtn" class="secondary">ВОЙТИ</button></div></div>
+    <div class="server-row"><span class="status-dot"></span><span id="connectionText">Подключение к серверу не настроено</span></div>
+    <details><summary>Настройки подключения</summary><label>АДРЕС ИГРОВОГО СЕРВЕРА</label><input id="serverUrl" placeholder="ws://localhost:3000"><small>Для игры через интернет укажи публичный адрес своего сервера (wss://...)</small></details>
+  </div>
+  <div class="feature-row"><div><b>01</b><span>СОБЕРИ КОМПАНИЮ</span></div><div><b>02</b><span>ОТВЕЧАЙ ПЕРВЫМ</span></div><div><b>03</b><span>ЗАБЕРИ ПОБЕДУ</span></div></div>
+</section>
+<section id="room" class="screen">
+  <div class="room-head"><div><div class="eyebrow">КОМНАТА ОЖИДАНИЯ</div><h2>ГОТОВЫ К БЕЗУМИЮ?</h2></div><div class="room-code">КОД КОМНАТЫ <b id="roomCodeView">------</b><button id="copyCode">КОПИРОВАТЬ</button></div></div>
+  <div class="panel"><div class="panel-title">ИГРОКИ <span id="playerCount">0/8</span></div><div id="players" class="players"></div>
+  <div class="room-actions"><button id="startBtn" class="primary">НАЧАТЬ ИГРУ ↗</button><button id="leaveBtn" class="secondary">ВЫЙТИ</button></div><p class="hint">Для старта нужно минимум 2 игрока. Хозяин комнаты запускает раунд.</p></div>
+</section>
+<section id="game" class="screen">
+  <div class="game-top"><span id="roundLabel">РАУНД 1</span><span id="timer">20</span><span id="questionNumber">ВОПРОС 1</span></div>
+  <div class="progress"><div id="progressBar"></div></div>
+  <div class="question-card"><div id="category" class="eyebrow">ОБЩИЕ ЗНАНИЯ</div><h2 id="question">Загрузка вопроса…</h2><div id="answers" class="answers"></div><div id="answerFeedback" class="feedback"></div></div>
+  <div class="panel scoreboard"><div class="panel-title">ТАБЛИЦА ЛИДЕРОВ</div><div id="scores"></div></div>
+</section>
+<section id="results" class="screen">
+  <div class="eyebrow">ИГРА ОКОНЧЕНА</div><h1>ВОТ ЭТО <span>БИТВА!</span></h1><div class="panel"><div class="winner">🏆</div><h2 id="winnerName">ПОБЕДИТЕЛЬ</h2><div id="finalScores"></div><button id="backHome" class="primary">В ГЛАВНОЕ МЕНЮ</button></div>
+</section>
+<div id="toast" class="toast"></div>
+</main>
+<footer>ТУПОЙ И ЕЩЁ ТУПЕЕ <span>•</span> НЕ ПУТАЙ УВЕРЕННОСТЬ С УМОМ</footer>
+<script src="renderer.js"></script>
+</body></html>

@@ -1,0 +1,12 @@
+{
+  "name": "tupoy-online-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebSocket server for ТУПОЙ И ЕЩЁ ТУПЕЕ",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
